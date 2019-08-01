@@ -102,7 +102,6 @@ A global interpreter lock (GIL) is a mechanism used in computer-language interpr
 
 [More Info](https://www.geeksforgeeks.org/what-is-the-python-global-interpreter-lock-gil/)
 
-___### Is Python multithreaded how thread works___
-___### Python Inheritance___
-___### Can we overload function in python inheritance___
-___### ___
+### _Is Python multithreaded how thread works_
+### _Python Inheritance_
+### _Can we overload function in python inheritance_
