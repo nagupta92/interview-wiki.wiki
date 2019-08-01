@@ -1,4 +1,4 @@
-## Difference between **Python 2 and Python 3** - 
+# Difference between **Python 2 and Python 3** - 
 
 The print function
 Very trivial, and the change in the print-syntax is probably the most widely known change, but still it is worth mentioning: Python 2’s print statement has been replaced by the print() function, meaning that we have to wrap the object that we want to print in parantheses.
