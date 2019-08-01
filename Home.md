@@ -1,4 +1,18 @@
 Welcome to the interview-wiki wiki!
+### General Questions - 
+
+Questions to ask in a Pull Request review
+Here are the questions I look to give or get in a code review. There are probably more good questions, but these are the ones I find most important. These questions might also help determine whom the reviewer(s) should be for each PR:
+* 		Does it solve the problem as defined in the ticket?
+* 		Does it fit into the overall application architecture?
+* 		Is it well architected as a whole?
+* 		Does it follow best practices?
+* 		Is the syntax correct?
+* 		Does it improve or less the maintainability of the code base?
+* 		Is it inline with — or does it enhance — the branding and styles?
+* 
+
+
 
 Front End UI questions - 
 
