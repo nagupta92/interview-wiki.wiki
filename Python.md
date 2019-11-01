@@ -1,4 +1,4 @@
-[Difference between Python 2 and Python 3](#Decorators)
+[Difference between Python 2 and Python 3](#Difference between)
 
 ### Difference between **Python 2 and Python 3** - 
 The print function
