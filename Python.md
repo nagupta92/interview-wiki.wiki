@@ -1,4 +1,4 @@
-[Difference between Python 2 and Python 3](#Difference%20between)
+[Difference between Python 2 and Python 3](#Difference%20between%20Python%202)
 
 ### Difference between **Python 2 and Python 3** - 
 The print function
