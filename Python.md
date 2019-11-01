@@ -1,4 +1,4 @@
-[Difference between Python 2 and Python 3](#Difference-between-**Python-2-and-Python-3**)<br>
+[Difference between Python 2 and Python 3](#Difference-between-Python-2-and-Python-3)<br>
 [What is pickling and unpickling and why it is used](#What-is-pickling-and-unpickling-and-why-it-is-used)<br>
 [Libraries-of-Python](#Libraries-of-Python)
 
