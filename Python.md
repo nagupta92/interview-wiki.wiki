@@ -1,5 +1,5 @@
-[Difference between Python 2 and Python 3](#Difference%20between%20Python%202)<br>
-[What is pickling and unpickling and why it is used](#Libraries-of-Python)
+[Difference between Python 2 and Python 3](#Difference-between-Python-2)<br>
+[What is pickling and unpickling and why it is used](#Libraries-of)
 
 ### Difference between **Python 2 and Python 3** - 
 The print function
